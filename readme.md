@@ -32,9 +32,9 @@ Our long-term goal is to understand whether sequential AI scene generation and i
 
 # Research Challenges
 
-> 1. World Consistency - Ensuring the generated world remains spatially coherent over time without visual drift or slop.
-> 2. Spatial Understanding - Representing movements, viewpoint changes and camera position using models that were not designed for persistent 3d navigation or generation.
-> 3. Time to Generate (Hardest) - Navigation should not be very slow and affected by the slow generation process of the model.
+1. World Consistency - Ensuring the generated world remains spatially coherent over time without visual drift or slop.
+2. Spatial Understanding - Representing movements, viewpoint changes and camera position using models that were not designed for persistent 3d navigation or generation.
+3. Time to Generate (Hardest) - Navigation should not be very slow and affected by the slow generation process of the model.
 
 ---
 
